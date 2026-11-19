@@ -4,8 +4,8 @@ camera_name: narrow_stereo
 camera_matrix:
   rows: 3
   cols: 3
-  data: [967.81858,   0.     , 637.67951,
-           0.     , 965.3353 , 350.41122,
+  data: [967.81858,   0.     , 320,
+           0.     , 965.3353 , 240,
            0.     ,   0.     ,   1.     ]
 distortion_model: plumb_bob
 distortion_coefficients:
