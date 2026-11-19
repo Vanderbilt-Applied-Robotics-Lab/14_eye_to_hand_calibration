@@ -31,8 +31,7 @@ void EyeToHand::imageCallback(sensor_msgs::msg::Image::SharedPtr msg)
     try
     {
         // Use the image timestamp, not the latest robot pose.
-        auto tf = tf_buffer_->lookupTransform(
-            "end_effector", "base_link", rclcpp::Time(msg->header.stamp));
+        auto tf = tf_buffer_->lookupTransform("end_effector", "base_link", tf2::TimePointZero);
 
         cv::Mat image = cv_bridge::toCvCopy(msg, "bgr8")->image;
         cv::Mat gray;
